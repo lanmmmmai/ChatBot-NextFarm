@@ -1,0 +1,11 @@
+# Du lieu tho tai ve - khong commit (dung luong lon, ban quyen nguon)
+crawler/data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
