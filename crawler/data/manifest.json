@@ -1,5 +1,5 @@
 {
-  "crawled_at": "2026-08-17T07:36:58.806919+00:00",
+  "crawled_at": "2026-08-19T08:57:29.049628+00:00",
   "user_agent": "NextFarmBot/0.1 (nghien cuu hoc thuat; lien he: lanmmmiannn@gmail.com)",
   "records": [
     {
@@ -136,6 +136,66 @@
       "sha256_text": "cb40ee43ea21770e8412e00348faba57bd52901754330071e719ea993357a927",
       "raw_file": "data/raw/gso_lua_dong_xuan_2024.html",
       "text_file": "data/text/gso_lua_dong_xuan_2024.txt"
+    },
+    {
+      "id": "favri_ca_chua_ghep",
+      "crop": "ca_chua",
+      "region": "toan_quoc",
+      "publisher": "Vien Nghiencuu Rauqua (FAVRI)",
+      "url": "https://favri.org.vn/index.php/vi/nha-nong-lam-giau/949-ca-chua-ghep-khac-tinh-cua-benh-heo-xanh",
+      "note": "Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho lamdong_ca_chua (404).",
+      "fetched_at": "2026-08-19T08:57:24.706082+00:00",
+      "tls_verified": true,
+      "robots_note": "robots.txt: da doc",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://favri.org.vn/index.php/vi/nha-nong-lam-giau/949-ca-chua-ghep-khac-tinh-cua-benh-heo-xanh",
+      "encoding": "utf-8",
+      "extractor": "#content",
+      "elapsed_ms": 1182,
+      "text_length": 10250,
+      "sha256_raw": "fb25ff9f4ae9f0fd0b81f217580010c3b8e26a732ebadb95a9c4a6003dae0174",
+      "sha256_text": "5c3818a1057453379444f301eb7466491f375770b39718c31c85321eed5aecd0",
+      "raw_file": "data/raw/favri_ca_chua_ghep.html",
+      "text_file": "data/text/favri_ca_chua_ghep.txt"
+    },
+    {
+      "id": "favri_ca_chua_sau_benh",
+      "crop": "ca_chua",
+      "region": "toan_quoc",
+      "publisher": "Vien Nghiencuu Rauqua (FAVRI)",
+      "url": "https://favri.org.vn/index.php/vi/tin-tuc/thong-tin-khoa-hoc/905-nghien-cuu-giai-phap-loai-tru-sau-ben-o-ca-chua",
+      "note": "Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho hanoi_ca_chua (404).",
+      "fetched_at": "2026-08-19T08:57:20.920982+00:00",
+      "tls_verified": true,
+      "robots_note": "robots.txt: da doc",
+      "status": "ok",
+      "http_status": 200,
+      "final_url": "https://favri.org.vn/index.php/vi/tin-tuc/thong-tin-khoa-hoc/905-nghien-cuu-giai-phap-loai-tru-sau-ben-o-ca-chua",
+      "encoding": "utf-8",
+      "extractor": "#content",
+      "elapsed_ms": 1183,
+      "text_length": 12934,
+      "sha256_raw": "786dfdc5d16279df5b7d591b49c94914bc6720be1476a18aae0aa9a6eee73a00",
+      "sha256_text": "e01cc5e89b17cd83e7740c306fddfaa1dacff67ef4b8e7cd1a2b962a71468160",
+      "raw_file": "data/raw/favri_ca_chua_sau_benh.html",
+      "text_file": "data/text/favri_ca_chua_sau_benh.txt"
+    },
+    {
+      "id": "phutho_ca_chua",
+      "crop": "ca_chua",
+      "region": "trung_du_mien_nui",
+      "publisher": "So NN&PTNT Phu Tho",
+      "url": "https://phutho.gov.vn/vi/ky-thuat-trong-va-cham-soc-ca-chua",
+      "note": "Nguon chinh thuc thay the cho hanoi_ca_chua (404).",
+      "fetched_at": "2026-08-19T08:56:41.025575+00:00",
+      "tls_verified": true,
+      "robots_note": "robots.txt: da doc",
+      "status": "empty",
+      "http_status": 200,
+      "text_length": 35,
+      "extractor": "fallback:body",
+      "elapsed_ms": 20361
     }
   ]
 }

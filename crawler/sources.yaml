@@ -11,11 +11,21 @@ sources:
     note: Ten mien sonnptnt.hanoi.gov.vn da doi thanh sonnmt.hanoi.gov.vn.
       Ten mien moi song nhung bai viet nay 404 - CAN NGUOI TIM URL THAY THE.
 
-  - id: lamdong_ca_chua
+  - id: favri_ca_chua_sau_benh
     crop: ca_chua
-    region: tay_nguyen
-    publisher: Khuyen nong Lam Dong
-    url: http://khuyennong.lamdong.gov.vn/ky-thuat-trong-trot/ki-thuat-trong-rau/290-quy-trinh-k-thu-t-tr-ng-cay-ca-chua
+    region: toan_quoc
+    publisher: Vien Nghiencuu Rauqua (FAVRI)
+    url: https://favri.org.vn/index.php/vi/tin-tuc/thong-tin-khoa-hoc/905-nghien-cuu-giai-phap-loai-tru-sau-ben-o-ca-chua
+    note: Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho hanoi_ca_chua (404).
+
+  - id: favri_ca_chua_ghep
+    crop: ca_chua
+    region: toan_quoc
+    publisher: Vien Nghiencuu Rauqua (FAVRI)
+    url: https://favri.org.vn/index.php/vi/nha-nong-lam-giau/949-ca-chua-ghep-khac-tinh-cua-benh-heo-xanh
+    note: Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho lamdong_ca_chua (404).
+
+
 
   - id: ninhbinh_dua_chuot_dong
     crop: dua_chuot
