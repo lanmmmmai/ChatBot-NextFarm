@@ -1,0 +1,59 @@
+# Danh sach nguon tai lieu ky thuat canh tac.
+# File nay CHI chua URL va metadata. Khong duoc chua bat ky so lieu nong hoc nao.
+# Them nguon = them muc vao day, khong sua code.
+
+sources:
+  - id: hanoi_ca_chua
+    crop: ca_chua
+    region: dong_bang_song_hong
+    publisher: So NN&MT Ha Noi
+    url: https://sonnmt.hanoi.gov.vn/cat172/2039/Ky-thuat-trong-cay-ca-chua
+    note: Ten mien sonnptnt.hanoi.gov.vn da doi thanh sonnmt.hanoi.gov.vn.
+      Ten mien moi song nhung bai viet nay 404 - CAN NGUOI TIM URL THAY THE.
+
+  - id: favri_ca_chua_sau_benh
+    crop: ca_chua
+    region: toan_quoc
+    publisher: Vien Nghiencuu Rauqua (FAVRI)
+    url: https://favri.org.vn/index.php/vi/tin-tuc/thong-tin-khoa-hoc/905-nghien-cuu-giai-phap-loai-tru-sau-ben-o-ca-chua
+    note: Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho hanoi_ca_chua (404).
+
+  - id: favri_ca_chua_ghep
+    crop: ca_chua
+    region: toan_quoc
+    publisher: Vien Nghiencuu Rauqua (FAVRI)
+    url: https://favri.org.vn/index.php/vi/nha-nong-lam-giau/949-ca-chua-ghep-khac-tinh-cua-benh-heo-xanh
+    note: Nguon chinh thuc tu Vien Nghiencuu Rauqua thay the cho lamdong_ca_chua (404).
+
+
+
+  - id: ninhbinh_dua_chuot_dong
+    crop: dua_chuot
+    region: dong_bang_song_hong
+    publisher: Khuyen nong Ninh Binh
+    url: https://khuyennong.ninhbinh.gov.vn/khoa-hoc-ky-thuat/ky-thuat-trong-va-cham-soc-dua-chuot-vu-dong-781.html
+
+  - id: ninhbinh_dua_chuot_quytrinh
+    crop: dua_chuot
+    region: dong_bang_song_hong
+    publisher: Khuyen nong Ninh Binh
+    url: https://khuyennong.ninhbinh.gov.vn/khoa-hoc-ky-thuat/quy-trinh-san-xuat-dua-chuot-792.html
+
+  - id: hatinh_dua_chuot_vietgap
+    crop: dua_chuot
+    region: bac_trung_bo
+    publisher: NTM Ha Tinh
+    url: https://nongthonmoi.hatinh.gov.vn/Khoa-hoc-cong-nghe/Ky-thuat-trong-dua-chuot-theo-huong-tieu-chuan-VietGAP-7401.html
+
+  - id: laichau_dua_chuot_xuanhe
+    crop: dua_chuot
+    region: trung_du_mien_nui
+    publisher: So NN&MT Lai Chau
+    url: https://sonnmt.laichau.gov.vn/thu-vien/tai-lieu/ky-thuat-trong-va-cham-soc-cay-dua-chuot-vu-xuan-he.html
+
+  - id: gso_lua_dong_xuan_2024
+    crop: lua
+    region: toan_quoc
+    publisher: Tong cuc Thong ke
+    url: https://www.nso.gov.vn/tin-tuc-thong-ke/2024/07/ket-qua-san-xuat-vu-dong-xuan-nam-2024/
+    note: Ten mien gso.gov.vn da doi thanh nso.gov.vn (chung chi TLS chi cap cho nso.gov.vn)
